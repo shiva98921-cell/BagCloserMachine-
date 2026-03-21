@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Top-quality industrial packaging machines, continuous band sealers, and portable bag closers. Expert repair services, spare parts, and on-site support available across India.">
+    <meta name="keywords" content="Packaging Machines, Bag Closer Machine, Band Sealer, Machine Repair, Machine Spare Parts, Industrial Sewing Machine, India">
+    <meta name="author" content="Bag Closer & Sealing Machine Repair">
+    <title>Bag Closer & Machine Experts</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Base Styles & Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { color: #0a2540; }
+        
+        /* 3D Variables & Colors */
+        :root {
+            --primary: #0a2540; /* Trustworthy Corporate Blue */
+            --secondary: #ff6b00; /* Energetic Orange */
+            --light: #ffffff;
+            --shadow-3d: 0 10px 30px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.1);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* Navbar */
+        header {
+            background: var(--primary);
+            color: var(--light);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--secondary); }
+        nav ul { display: flex; list-style: none; gap: 2rem; }
+        nav ul li a { color: var(--light); text-decoration: none; font-weight: 600; transition: color 0.3s; }
+        nav ul li a:hover { color: var(--secondary); }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5rem 5%;
+            background: linear-gradient(135deg, #ffffff 0%, #e0eaf5 100%);
+            min-height: 80vh;
+        }
+        .hero-text { flex: 1; padding-right: 2rem; }
+        .hero-text h1 { font-size: 3rem; margin-bottom: 1rem; line-height: 1.2; }
+        .hero-text h1 span { color: var(--secondary); }
+        .hero-text p { font-size: 1.2rem; color: #555; margin-bottom: 2rem; }
+        .hero-image { flex: 1; text-align: center; position: relative; }
+        
+        /* 3D Client Image Treatment */
+        .client-img-container {
+            position: relative;
+            display: inline-block;
+            border-radius: 20px;
+            padding: 10px;
+            background: linear-gradient(145deg, #ffffff, #e6e6e6);
+            box-shadow:  20px 20px 60px #caced1, -20px -20px 60px #ffffff;
+            transform: perspective(1000px) rotateY(-5deg);
+            transition: var(--transition);
+        }
+        .client-img-container:hover {
+            transform: perspective(1000px) rotateY(0deg) scale(1.02);
+        }
+        .client-img-container img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 15px;
+            display: block;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+        }
+        .btn-primary { background: var(--secondary); color: var(--light); border: 2px solid var(--secondary); }
+        .btn-primary:hover { background: transparent; color: var(--secondary); transform: translateY(-3px); }
+
+        /* Stats Section */
+        .stats {
+            background: var(--primary);
+            color: var(--light);
+            padding: 3rem 5%;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            flex-wrap: wrap;
+        }
+        .stat-item h3 { font-size: 2.5rem; color: var(--secondary); margin-bottom: 0.5rem; }
+        .stat-item p { font-size: 1.1rem; font-weight: 300; }
+
+        /* Services Section */
+        .services { padding: 5rem 5%; text-align: center; }
+        .section-title { font-size: 2.5rem; margin-bottom: 3rem; position: relative; display: inline-block; }
+        .section-title::after {
+            content: ''; position: absolute; width: 50%; height: 3px; background: var(--secondary);
+            bottom: -10px; left: 25%;
+        }
+        .service-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;
+        }
+        .service-card {
+            background: var(--light); padding: 2rem; border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border-bottom: 4px solid transparent;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-3d);
+            border-bottom: 4px solid var(--secondary);
+        }
+        .service-card i { font-size: 3rem; color: var(--secondary); margin-bottom: 1rem; }
+        .service-card h3 { margin-bottom: 1rem; font-size: 1.3rem; }
+
+        /* Machines 3D Gallery */
+        .machines { padding: 5rem 5%; background: #e0eaf5; text-align: center; }
+        .machine-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin-top: 3rem;
+        }
+        .machine-card {
+            background: var(--light); border-radius: 20px; overflow: hidden;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+            transition: var(--transition);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+        .machine-card:hover {
+            transform: translateY(-15px) rotateX(2deg) rotateY(-2deg);
+            box-shadow: var(--shadow-3d);
+        }
+        .machine-card img {
+            width: 100%; height: 250px; object-fit: contain; padding: 1rem;
+            background: #fff; border-bottom: 1px solid #eee;
+        }
+        .machine-info { padding: 1.5rem; text-align: left; }
+        .machine-info h3 { margin-bottom: 0.5rem; font-size: 1.2rem; }
+
+        .reviews {
+            padding: 5rem 5%;
+            background: #ffffff;
+            text-align: center;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+            max-width: 1400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .review-card {
+            background: #ffffff;
+            color: #333;
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: left;
+            position: relative;
+            transition: var(--transition);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid #eee;
+        }
+
+        .review-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            border-color: #f39c12;
+        }
+
+        .stars {
+            color: #f39c12; /* Premium Gold/Orange */
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-text {
+            font-style: italic;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            color: #555;
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .initial-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: #fff;
+        }
+
+        .reviewer-details h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+            color: #0a2540;
+        }
+
+        .reviewer-details p {
+            font-size: 0.85rem;
+            color: #777;
+        }
+
+        /* Footer & Location */
+        footer { background: var(--primary); color: var(--light); padding: 4rem 5% 1rem; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-col h3 { color: var(--secondary); margin-bottom: 1.5rem; }
+        .footer-col p, .footer-col a { color: #ccc; text-decoration: none; margin-bottom: 0.5rem; display: block; }
+        .footer-col i { color: var(--secondary); margin-right: 10px; width: 20px; }
+        .map-container iframe { width: 100%; height: 200px; border: none; border-radius: 10px; }
+        .copyright { text-align: center; border-top: 1px solid #2a4158; padding-top: 1rem; color: #888; font-size: 0.9rem; }
+
+        /* Floating Contact Buttons */
+        .fab-container { position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: column; gap: 15px; z-index: 1000; }
+        .fab {
+            width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 1.8rem; color: white; text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3); transition: transform 0.3s;
+        }
+        .fab:hover { transform: scale(1.1); }
+        .fab-whatsapp { background-color: #25D366; }
+        .fab-call { background-color: #007bff; }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; padding-top: 2rem; }
+            .hero-text { padding-right: 0; margin-bottom: 3rem; }
+            nav ul { display: none; /* Can implement hamburger menu later */ }
+        }
+
+        /* Responsive grid adjustments */
+        @media (max-width: 1200px) {
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- <div class="logo-icon">⚙️</div> -->
+        <div class="logo">Bag Closer & Sealing Machine</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#machines">Our Machines</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Bag Closer & </h1>
+            <h1><span>Sealing Machine Experts</span></h1>
+            <p>We provide top-tier continuous band sealers, bag closers, and expert repair services across India. Professional quality you can rely on.</p>
+            <a href="#machines" class="btn btn-primary">Explore Machines</a>
+        </div>
+        <div class="hero-image">
+            <div class="client-img-container">
+                <img src="assets/hero_owner.jpeg" alt="Business Owner - Expert in Machinery" onerror="this.src='https://via.placeholder.com/400x500?text=Client+Photo'">
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-item">
+            <h3>500+</h3>
+            <p>Happy Corporate Clients</p>
+        </div>
+        <div class="stat-item">
+            <h3>100%</h3>
+            <p>Genuine Parts</p>
+        </div>
+        <div class="stat-item">
+            <h3>15+</h3>
+            <p>Years of Expertise</p>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-clock"></i>
+                <h3>Open Daily</h3>
+                <p>We are available from <strong>8:00 AM to 8:00 PM</strong>, ensuring your business never stops.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <h3>New Machines Sales</h3>
+                <p>Explore our range of high-quality, durable packaging and sealing machines ready for deployment.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <h3>Expert Repairing</h3>
+                <p>Professional machine repair services at very decent and transparent prices.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-gears"></i>
+                <h3>Spare Parts Hub</h3>
+                <p>Find authentic and reliable spare parts for all kinds of industrial packaging machines.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>On-Site Support</h3>
+                <p>We provide rapid on-site servicing based on your location to minimize your downtime.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="machines" id="machines">
+        <h2 class="section-title">Premium Machines Available</h2>
+        <div class="machine-grid">
+            
+            <div class="machine-card">
+                <img src="assets/conveyor_sealer.jpeg" alt="Industrial Band Conveyor Sealer" onerror="this.src='https://via.placeholder.com/300x250?text=Machine+1'">
+                <div class="machine-info">
+                    <h3>Heavy Duty Conveyor Sealer</h3>
+                    <p>Perfect for high-volume industrial packaging lines.</p>
+                </div>
+            </div>
+
+            <div class="machine-card">
+                <img src="assets/band_sealer.jpeg" alt="Band Sealer with Product Packets" onerror="this.src='https://via.placeholder.com/300x250?text=Machine+3'">
+                <div class="machine-info">
+                    <h3>Multi-Purpose Band Sealer</h3>
+                    <p>Ideal for food, chemicals, and pharmaceutical packaging.</p>
+                </div>
+            </div>
+
+            <div class="machine-card">
+                <img src="assets/bag_closer_portable.jpeg" alt="Portable Bag Closer Machine" onerror="this.src='https://via.placeholder.com/300x250?text=Machine+4'">
+                <div class="machine-info">
+                    <h3>Portable Bag Closer</h3>
+                    <p>Lightweight, fast, and durable stitching for gunny and woven bags.</p>
+                </div>
+            </div>
+
+            <div class="machine-card">
+                <img src="assets/ariva_bag_closer.jpeg" alt="ARIVA Bag Closer Machine" onerror="this.src='https://via.placeholder.com/300x250?text=Machine+5'">
+                <div class="machine-info">
+                    <h3>ARIVA Premium Bag Closer</h3>
+                    <p>Heavy-duty motor, ISO certified quality, made in India for robust use.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="reviews" id="reviews">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"Best machine repair service in Meerut! They fixed my bag closer in just a few hours and the price was very reasonable. Highly recommended to all factory owners."</p>
+                <div class="reviewer-info">
+                    <div class="initial-circle" style="background: #f39c12;">R</div>
+                    <div class="reviewer-details">
+                        <h4>Ramesh Gupta</h4>
+                        <p>Flour Mill Owner, Meerut</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"Very good service and very nice behaviour. The owner is very knowledgeable and honest. I got my sealing machine repaired at a very decent price. Will come again!"</p>
+                <div class="reviewer-info">
+                    <div class="initial-circle" style="background: #2980b9;">S</div>
+                    <div class="reviewer-details">
+                        <h4>Suresh Kumar</h4>
+                        <p>Packaging Business, Hapur</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"Got the spare parts for my old machine here when no one else had them. They keep a very good stock of all types of machine parts. Open every day which is very convenient."</p>
+                <div class="reviewer-info">
+                    <div class="initial-circle" style="background: #c0392b;">P</div>
+                    <div class="reviewer-details">
+                        <h4>Pradeep Mittal</h4>
+                        <p>Feed Manufacturing, Ghaziabad</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">"The best service I was given here. Nice behaviour and very good workers. My conveyor bag closing machine was repaired perfectly. Service is top class!"</p>
+                <div class="reviewer-info">
+                    <div class="initial-circle" style="background: #8e44ad;">V</div>
+                    <div class="reviewer-details">
+                        <h4>Vijay Agarwal</h4>
+                        <p>Cement Packaging, Bulandshahr</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-phone"></i> +91 89232 01514 </p>
+                <p><i class="fa-solid fa-clock"></i> Open Daily: 8:00 AM - 8:00 PM</p>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Our Location</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Ghopla Rd, Shatabdi Nagar, Rithani, Meerut, Uttar Pradesh 250103</p>
+                <a href="https://maps.app.goo.gl/S4fcBnYFoQ8KdjfU8" target="_blank" class="btn btn-primary" style="padding: 0.5rem 1rem; margin-top: 10px; font-size: 0.9rem;">Get Directions on Map</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#machines">Machines</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Bag Closer & Sealing Machine Repair. All Rights Reserved. Trusted by 500+ Indian Businesses.</p>
+        </div>
+    </footer>
+
+    <div class="fab-container">
+        <a href="https://wa.me/918923201514?text=Hello%2C%20I%20need%20machine%20repair%20service" target="_blank" class="fab fab-whatsapp" aria-label="WhatsApp Us">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="tel:+918923201514" class="fab fab-call" aria-label="Call Us">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+    </div>
+
+</body>
+</html>
